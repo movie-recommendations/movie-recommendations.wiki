@@ -8,6 +8,6 @@
 6. Ссылка на фронтэнд: https://movie-recommendations.github.io/frontend/#/
 7. Админка сайта: http://5.181.253.46/admin <br>
 Логин: first@mail.ru, second@mail.ru, third@mail.ru,fourth@mail.ru <br>
-Пароль: 1234-4321
+Пароль: 1234-4321 <br>
 8.Документация API: <br>
 http://5.181.253.46/api/docs/redoc/ и http://5.181.253.46/api/docs/swagger/
