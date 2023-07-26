@@ -6,7 +6,10 @@
 4. [Figma - дизайн КиноТочки](https://www.figma.com/file/zcKsFhafzFR5uJpQ2p5MZv/%D0%9A%D0%B8%D0%BD%D0%BE%D0%A2%D0%BE%D1%87%D0%BA%D0%B0?type=design&node-id=30-220&mode=design&t=CblWgTveFpaoJAX7-0)
 5. [Форма для вопросов командам](https://docs.google.com/spreadsheets/d/1nsjCyzh0A6nLxcrJQOT1unLr-CNJ02-Q7uZZGDiX6tg/edit?usp=sharing)
 6. Ссылка на фронтэнд: https://movie-recommendations.github.io/frontend/#/
-7. Админка сайта: http://5.181.253.46/admin
+7. Админка сайта: http://5.181.253.46/admin <br>
+Логин: first@mail.ru, second@mail.ru, third@mail.ru,fourth@mail.ru <br>
+Пароль: 1234-4321
+8.
 
 Документация API: 
 http://5.181.253.46/api/docs/redoc/ и http://5.181.253.46/api/docs/swagger/
