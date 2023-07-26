@@ -1,6 +1,6 @@
 Всем привет! Добро пожаловать!
 
 1. [Общий рабочий файл](https://docs.google.com/spreadsheets/d/10XjSj2QuA6_Qu5nvRYoK9uxRYEePOlZ8/edit?usp=sharing&ouid=118115017155856361872&rtpof=true&sd=true) (контакты, фич-лист, план работ, вопросы менторам, follow up, стратегия тестирования QA, таблица валидации).
-2. [Яндекс календарь нашего проекта](https://calendar.yandex.ru/export/ics.xml?private_token=88f89431865d8f3207ac47ab9a4ac7b9447f149c&tz_id=Europe%2FMoscow)
+2. [Яндекс календарь нашего проекта](https://calendar.yandex.ru/embed/week?private_token=88f89431865d8f3207ac47ab9a4ac7b9447f149c&tz_id=Europe/Moscow)
 3. [User Story Map](https://miro.com/app/board/uXjVM7o8khY=/)
 4. [Форма для вопросов командам](https://docs.google.com/spreadsheets/d/1nsjCyzh0A6nLxcrJQOT1unLr-CNJ02-Q7uZZGDiX6tg/edit?usp=sharing)
