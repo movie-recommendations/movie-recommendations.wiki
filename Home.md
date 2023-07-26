@@ -9,7 +9,5 @@
 7. Админка сайта: http://5.181.253.46/admin <br>
 Логин: first@mail.ru, second@mail.ru, third@mail.ru,fourth@mail.ru <br>
 Пароль: 1234-4321
-8.
-
-Документация API: 
+8.Документация API: <br>
 http://5.181.253.46/api/docs/redoc/ и http://5.181.253.46/api/docs/swagger/
